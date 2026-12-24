@@ -1,0 +1,90 @@
+:root{
+    --Basistekst: hsl(24, 30%, 16%);
+    --Donkerbruin: hsl(24, 48%, 22%);
+    --Donkerder: hsl(24, 52%, 14%);
+    --Linkkleur: hsl(28, 75%, 36%);
+    --Accentkleur: hsl(24, 85%, 45%);
+    --Donkeroranje: hsl(24, 85%, 36%);
+    --Lichtaccent: hsl(34, 45%, 88%);
+    --Lichte_hero-tekst: hsl(36, 45%, 94%);
+    --Crème_achtergrond: hsl(34, 33%, 95%);
+    --Tabelrand: hsl(30, 22%, 84%);
+    --Invoerveldrand: hsl(30, 18%, 82%);
+    --Wit: hsl(0, 0%, 100%);
+
+}
+
+/*
+
+Basistekst
+Donkerbruin (primair / hero)
+Donkerder espresso (hero-vlak / footer)
+Linkkleur (warm koper)
+Accentkleur (karameloranje)
+Donkeroranje (hover/focus)
+Lichtaccent (zacht beige-oranje)
+Lichte hero-tekst
+Crème achtergrond
+Tabelrand
+Invoerveldrand
+Wit
+
+*/
+
+body{
+max-width: 70rem;
+margin: 0 auto; 
+padding: 1rem;
+}
+#logo{
+    height: 3.5rem;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    border-radius: 8px;
+
+    width: 100%;
+    text-align: right;
+
+}
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    list-style: none;
+    margin-left: auto;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-text);
+}
+
+.hero{
+    background-color: var(--Donkerder);
+    display: flex;
+    
+    border-radius: 0.5rem;
+    color: var(--Wit);
+    font-size: 1.5rem;
+    padding: 4rem 0;
+}
+.hero div{
+    padding: 0 2.5rem;
+}
+
+.delivery-info span{
+    color:var(--color-accent)
+}
+.cta {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: .8rem 1.5rem;
+    background-color: var(--Accentkleur);
+
+    border-radius: 20px;
+}
+
