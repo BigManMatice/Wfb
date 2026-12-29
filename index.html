@@ -20,20 +20,158 @@
         </ul>
     </nav>
     <main>
-        <header class="hero" id="hero">
-            <div>
+        <header class="hero base" id="hero">
+            <div class="left">
                 <h1>Vers gebrande koffie voor elke zetmethode.</h1>
                 <p>
                     Bij KoffieKade branden we elke week kleinschalig in Brugge. Voor 15 uur besteld, morgen verzonden.
                 </p>
             </div>
-            <div>
+            <div class="right">
                 <a href="#" class="cta">Bekijk onze koffies</a>
             </div>
         </header>
 
+        <section id="Producten">
+            <h2>Populaire koffeis</h2>
+            <div class="product-grid">
+                <article class="product-card">
+                    <img src="images/brugse_blend.png" alt="Brugse Blend">
+                    <h3>Brugse Blend</h3>
+                    <p class="Info">Volle espresso met toetsen van pure chocolade en geroosterde hazelnoot.</p>
+                    <p class="Price"><b>€ 12.95 </b>incl. btw</p>
+                </article>
+                <article class="product-card">
+                    <img src="images/ethiopie_yirgacheffe.png" alt="ethiopie yirgacheffe">
+                    <h3>Ethiopie Yirgacheffe</h3>
+                    <p class="Info">Bloemige filterkoffie met frisse citrus en bergamot uit het hoogland.</p>
+                    <p class="Price"><b>€ 12.95 </b>incl. btw</p>
+                </article>
+                <article class="product-card">
+                    <img src="images/colombia_supremo.png" alt="colombia supremo">
+                    <h3>Colombia Supremo</h3>
+                    <p class="Info">Evenwichtige koffie met zachte karamel en rijp rood fruit.</p>
+                    <p class="Price"><b>€ 12.95 </b>incl. btw</p>
+                </article>
+                <article class="product-card">
+                    <img src="images/decafe_peru.png" alt="decafe peru">
+                    <h3>Decafe Peru</h3>
+                    <p class="Info">Volle espresso met toetsen van pure chocolade en geroosterde hazelnoot.</p>
+                    <p class="Price"><b>€ 12.95 </b>incl. btw</p>
+                </article>
+            </div>
+            <p class="center">Gratis verzending vanaf €45</p>
+        </section>
+        <section>
+            <h2>Waarom KoffieKade?</h2>
+            <div class="why-us" id="why-us">
+                <div class="why-us-left">
+                    <img src="images/branderij_brugge.png" alt="branderij Brugge">
+                    <figcaption>Onze branderij in hartje Brugge.</figcaption>
+                </div>
+                <div class="why-us-right">
+                    <ul>
+                        <li>Direct trade: eerlijke prijs voor boeren.</li>
+                        <li>Wekelijks vers gebrand in kleine batches.</li>
+                        <li>Gratis zetadvies bij elke bestelling.</li>
+                        <li>Duurzame en recyclebare verpakkingen.</li>
+                    </ul>
+                    <h3><b>Prijzen per zak van 250 g</b></h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Koffiesoort</th>
+                                <th>Brandprofiel</th>
+                                <th>Prijs</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Brugse Blend</td>
+                                <td>Medium-donker</td>
+                                <td>€ 12,95</td>
+                            </tr>
+                            <tr>
+                                <td>Ethiopië Yirgacheffe</td>
+                                <td>Licht</td>
+                                <td>€ 14,50</td>
+                            </tr>
+                            <tr>
+                                <td>Colombia Supremo</td>
+                                <td>Medium</td>
+                                <td>€ 13,75</td>
+                            </tr>
+                            <tr>
+                                <td>Decafé Peru</td>
+                                <td>Medium-donker</td>
+                                <td>€ 13,25</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <h3>In 3 stappen  vers gebrand</h3>
+                    <ol>
+                        <li>Koffiebessen plukken & verwerken.</li>
+                        <li>Wekelijks kleinschalig branden.</li>
+                        <li>Vers verpakt & direct verzonden.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+        <section class="contact" id="contact">
+            <div class="why-us-left">
+                <h2>Vraag een offerte aan</h2>
 
-    </main>
+                <p>
+                    Grote bestelling? Je ontvangt binnen 1 werkdag een prijs op maat. Liever iemand aan de lijn? Bel of
+                    mail ons.
+                </p>
+                <ul>
+                    <li class="link bold">056 00 00 00</li>
+                    <li class="link bold">info@buizenshop.example</li>
+                </ul>
+
+                <h3>Openingstijden</h3>
+                <p><span class="bold">Maandag tot vrijdag</span></p>
+                <p>7:30 - 17:00 uur</p>
+                <p><span class="bold">Zaterdag</span></p>
+                <p>8.00 - 12.00 uur</p>
+            </div>
+
+            <div class="why-us-right">
+                <form action="https://jkorpela.fi/cgi-bin/echo.cgi" method="POST">
+                    <label for="name">Naam</label>
+                    <input id="name" name="name" type="text" placeholder="Naam">
+
+                    <label for="email">E-mailadres</label>
+                    <input id="email" name="email" type="email" placeholder="naam@voorbeeld.be">
+
+                    <label for="tel">Telefoonnummer</label>
+                    <input id="tel" name="tel" type="tel" placeholder="04xx/12.34.56">
+
+                    <label for="Toepassing">Toepassing</label>
+                    <select id="Toepassing" name="Toepassing">
+                        <option value="Riolering">Riolering</option>
+                        <option value="Regenwater">Regenwater</option>
+                        <option value="Afvoer">Afvoer</option>
+                    </select>
+
+                    <label for="meterBuis">Aantal meter buis</label>
+                    <input id="meterBuis" name="meterBuis" type="number" placeholder="30">
+
+                    <label for="Opmerking">Opmerkingen</label>
+                    <textarea id="Opmerking" name="Opmerking"></textarea>
+
+                    <label>
+                        <input type="checkbox" id="allow-form" name="allow-form" value="ja">
+                        Ik ga akkoord met de algemene voorwaarden
+                    </label>
+
+                    <button class="cta" type="submit">Offerte aanvragen</button>
+                </form>
+
+            </div>
+        </section>
+        </main>
 </body>
 
 </html>

@@ -35,6 +35,7 @@ body{
 max-width: 70rem;
 margin: 0 auto; 
 padding: 1rem;
+background-color: var(--Crème_achtergrond);
 }
 #logo{
     height: 3.5rem;
@@ -65,26 +66,127 @@ a {
 
 .hero{
     background-color: var(--Donkerder);
-    display: flex;
-    
     border-radius: 0.5rem;
     color: var(--Wit);
     font-size: 1.5rem;
-    padding: 4rem 0;
-}
-.hero div{
-    padding: 0 2.5rem;
+    padding: 4rem 2.5rem;
 }
 
-.delivery-info span{
-    color:var(--color-accent)
+.base{
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: space-between;
+    align-items: center;
 }
+
+.left{
+    max-width: 40rem;
+    padding-right: 10rem;
+}
+
+.right{
+    display: flex;
+    align-items: center;
+}
+
+img {
+    max-width: 100%;
+
+}
+
+#Producten img{
+    height: auto;
+    border-radius: 8px;
+}
+
+#Producten{
+    border-radius: 8px;
+    display: flexbox;
+}
+
+.center{
+text-align: center;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 1rem;
+}
+
+.product-card{
+    background-color: var(--Wit);
+}
+.product-card h3, p{
+    padding: 0.5rem;
+}
+
 .cta {
     display: inline-block;
     margin-top: 1rem;
     padding: .8rem 1.5rem;
     background-color: var(--Accentkleur);
-
     border-radius: 20px;
 }
+.why-us{
+    display: flex;
+    flex-wrap: wrap;
+}
+.why-us-left{
+    max-width: 45rem;
+}
 
+.why-us-right{
+    margin-left: 2rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: var(--Tabelrand);
+    
+}
+
+th,
+td {
+    padding: .75rem;
+    border: 1px solid var(--Tabelrand);
+}
+
+.why-us h3{
+    margin-left: 1.50rem;
+}
+
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: var(--color-surface);
+    padding: 1rem;
+    border-radius: 8px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--color-text);
+}
+
+input:not(#allow-form),
+select,
+textarea {
+    padding: .5rem;
+    width: 100%;
+    background-color: var(--Wit);
+    border: 1px solid var(--Invoerveldrand);
+    border-radius: 6px;
+}
+input#tel, input#meterBuis {
+  width: 50%;
+}
